@@ -217,7 +217,7 @@
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/titulos.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Preparación antes del movimiento
       //- Título nivel 3 - Imagen
-      p(data-aos="fade-left") Antes de movilizar los animales se debe comprobar:
+      p(data-aos="fade-left") Antes de movilizar los animales, se debe comprobar:
       .row.bg-fondo-1(data-aos="fade-right")
         .col-12
           .pt-3.pb-5.px-5
@@ -921,8 +921,8 @@
       //- Inicio Tema3.7
       .row
         #t_3_7.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-          h2 3.7 Buenas Prácticas Ganaderas aplicadas al manejo
-      p(data-aos="fade-left") El manejo de los animales debe integrarse con las Buenas Prácticas Ganaderas, cuyo propósito es reducir peligros biológicos, físicos y químicos en la producción primaria y promover simultáneamente la sanidad, el bienestar animal y la protección ambiental. En términos prácticos, una explotación que aplica BPG debe procurar lo siguiente:
+          h2 3.7 Buenas prácticas ganaderas aplicadas al manejo
+      p(data-aos="fade-left") El manejo de los animales debe integrarse con las buenas prácticas ganaderas, cuyo propósito es reducir peligros biológicos, físicos y químicos en la producción primaria y promover simultáneamente la sanidad, el bienestar animal y la protección ambiental. En términos prácticos, una explotación que aplica BPG debe procurar lo siguiente:
       .row.bg-fondo-1(data-aos="fade-right")
         .col-12
           .pt-3.pb-5.px-5
@@ -1009,3 +1009,4 @@ export default {
 </script>
 
 <style lang="sass"></style>
+

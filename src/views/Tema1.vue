@@ -318,7 +318,7 @@
       .row.justify-content-center.align-items-stretch.mb-5
         .col-12.col-md-6.col-lg-5.mb-4.mb-lg-0(data-aos="fade-right")
           .bg-color-3.p-4.rounded-4.h-100.d-flex.align-items-center
-            p.mb-0 La comparación de sistemas exige identificar la disponibilidad estable de agua, alimento, personal y capital de trabajo. Una mayor cantidad de animales incrementa simultáneamente la demanda de alojamiento, la generación de deyecciones y la necesidad de control sanitario. Antes de ampliar el inventario debe comprobarse qué recurso limita la producción y cuánto costaría corregirlo. La capacidad nominal de los corrales no equivale a la capacidad funcional si existen fallas de bebida, ventilación o manejo de residuos.
+            p.mb-0 La comparación de sistemas exige identificar la disponibilidad estable de agua, alimento, personal y capital de trabajo. Una mayor cantidad de animales incrementa simultáneamente la demanda de alojamiento, la generación de deyecciones y la necesidad de control sanitario. Antes de ampliar el inventario, debe comprobarse qué recurso limita la producción y cuánto costaría corregirlo. La capacidad nominal de los corrales no equivale a la capacidad funcional si existen fallas de bebida, ventilación o manejo de residuos.
         .col-12.col-md-6.col-lg-3.mb-4.mb-lg-0(data-aos="zoom-in")
           .h-100.d-flex
             img.rounded-3(src="@/assets/curso/temas/t1/img9.png", alt="", style="width: 100%; height: 100%; object-fit: cover;")
@@ -371,7 +371,7 @@
                   img(src='@/assets/curso/temas/t1/tarjeta03_4.png')
               .col-lg-7.order-1.mb-3.mb-lg-0
                 h4 Lechones lactantes
-                p Comprende el periodo desde el nacimiento hasta el destete. Se realizan prácticas de identificación y manejo y se controlan el crecimiento, la vitalidad, la salud y la condición de los animales. Las intervenciones que puedan generar dolor solo se realizan cuando están justificadas, con procedimientos técnicamente adecuados y medidas de prevención y control del dolor.
+                p Comprende el periodo desde el nacimiento hasta el destete. Se realizan prácticas de identificación y manejo y se controla el crecimiento, la vitalidad, la salud y la condición de los animales. Las intervenciones que puedan generar dolor solo se realizan cuando están justificadas, con procedimientos técnicamente adecuados y medidas de prevención y control del dolor.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -506,7 +506,7 @@
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/titulos.svg')
         h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Concepto actualizado de bienestar animal
       //- Título nivel 3 - Imagen
-      p(data-aos="fade-left") El bienestar animal comprende el estado físico y mental del animal en relación con las condiciones en las que vive y muere. El ICA incorpora esta perspectiva dentro de la producción primaria y actualmente cuenta con una Metodología para evaluar el bienestar animal en porcinos, versión 4.0, actualizada para alinearse con las directrices más recientes de la OMSA. Esta metodología integra las cinco libertades y los cinco dominios, y organiza los indicadores en medidas basadas en el animal, los recursos y la gestión.
+      p(data-aos="fade-left") El bienestar animal comprende el estado físico y mental del animal en relación con las condiciones en las que vive y muere. El ICA incorpora esta perspectiva dentro de la producción primaria y actualmente cuenta con una metodología para evaluar el bienestar animal en porcinos, versión 4.0, actualizada para alinearse con las directrices más recientes de la OMSA. Esta metodología integra las cinco libertades y los cinco dominios, y organiza los indicadores en medidas basadas en el animal, los recursos y la gestión.
       p(data-aos="fade-left") La legislación colombiana reconoce además a los animales como seres sintientes y establece obligaciones de protección frente al dolor y el sufrimiento. El marco nacional incluye la Ley 1774 de 2016, el Decreto 2113 de 2017 y la Resolución 136 de 2020 para las especies porcinas, ovinas, caprinas y équidas.
       //- Título nivel 3 - Imagen
       .titulo-tercer-nivel.mb-5.mt-5(data-aos="fade-right")
@@ -654,7 +654,7 @@
       //- Inicio Tema1.4
       .row
         #t_1_4.titulo-segundo.color-acento-contenido(data-aos="fade-right")
-          h2 1.4 Buenas Prácticas Ganaderas aplicadas a las generalidades de la producción porcina
+          h2 1.4 Buenas prácticas ganaderas aplicadas a las generalidades de la producción porcina
       .row.justify-content-center.align-items-start.mb-2
         .col-12.col-md-8.col-lg-9.order-2.order-lg-1(data-aos="fade-right")
           .row.align-items-stretch.mb-4.g-0

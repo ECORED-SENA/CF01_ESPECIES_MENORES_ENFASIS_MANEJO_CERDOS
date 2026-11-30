@@ -58,7 +58,7 @@ export default {
           {
             numero: '1.4',
             titulo:
-              'Buenas Prácticas Ganaderas aplicadas a las generalidades de la producción porcina',
+              'Buenas prácticas ganaderas aplicadas a las generalidades de la producción porcina',
             hash: 't_1_4',
           },
         ],
@@ -124,7 +124,7 @@ export default {
           },
           {
             numero: '3.6',
-            titulo: 'Buenas Prácticas Ganaderas aplicadas al manejo',
+            titulo: 'Buenas prácticas ganaderas aplicadas al manejo',
             hash: 't_3_6',
           },
         ],

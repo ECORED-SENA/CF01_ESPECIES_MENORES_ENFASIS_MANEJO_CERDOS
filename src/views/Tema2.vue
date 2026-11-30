@@ -172,7 +172,7 @@
                               img(src='@/assets/curso/temas/t2/tarjeta02_8.svg' alt='' style="width: 90px; height: 90px; object-fit: contain;").mx-auto
                           .p-2
                             h4.card-title.text-center.mb-3.fw-bold Área de gestación
-                            p.text-start Permite alojar las hembras durante la gestación, con condiciones de espacio, ventilación, piso y acceso al agua acordes con el sistema de alojamiento utilizado.
+                            p.text-start Permite alojar a las hembras durante la gestación, con condiciones de espacio, ventilación, piso y acceso al agua acordes con el sistema de alojamiento utilizado.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden.p-4.text-center
                           .row.justify-content-center.mb-3.mt-3
                             .col-auto
@@ -243,7 +243,7 @@
         .col-lg-5.d-flex.order-1.order-lg-1
           figure.mb-0.w-100.h-100
             img.h-100.w-100(src='@/assets/curso/temas/t2/img6.png', alt='', style="object-fit: cover;")
-      p(data-aos="fade-left") Para estimar superficie útil se multiplica el inventario máximo simultáneo por el espacio adoptado por animal. Si un ejercicio establece 24 cerdos y un supuesto de diseño de 0,8 m² por animal, el área útil sería 19,2 m². Este valor no es una recomendación universal ni un mínimo legal. El espacio debe definirse según peso final, sistema de alojamiento, clima, bienestar y requisitos aplicables. Pasillos, almacenes y zonas de servicio se calculan por separado y no sustituyen superficie de uso animal.
+      p(data-aos="fade-left") Para estimar superficie útil, se multiplica el inventario máximo simultáneo por el espacio adoptado por animal. Si un ejercicio establece 24 cerdos y un supuesto de diseño de 0,8 m² por animal, el área útil sería 19,2 m². Este valor no es una recomendación universal ni un mínimo legal. El espacio debe definirse según peso final, sistema de alojamiento, clima, bienestar y requisitos aplicables. Pasillos, almacenes y zonas de servicio se calculan por separado y no sustituyen superficie de uso animal.
       //- Título nivel 3 - Imagen
       .titulo-tercer-nivel.mb-5.mt-5(data-aos="fade-right")
         img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/titulos.svg')
@@ -544,7 +544,7 @@
                   img(src='@/assets/curso/temas/t2/tarjeta07_4.png', alt='')
               .col-lg-7.order-1.mb-3.mb-lg-0
                 h4 Tanques de almacenamiento
-                p Permiten disponer de una reserva de agua para la explotación y deben protegerse frente a contaminación.
+                p Permiten disponer de una reserva de agua para la explotación y deben protegerse frente a la contaminación.
             .row.align-items-center.p-4.p-md-5
               .col-lg-5.order-2
                 figure
@@ -694,7 +694,7 @@
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t2/tarjeta10_1.png', alt='').w-100
                           .p-4
-                            h4.card-title.text-center.mb-3 Hidro lavadoras
+                            h4.card-title.text-center.mb-3 Hidrolavadoras
                             p Permiten aplicar agua a presión para remover suciedad y materia orgánica adherida a determinadas superficies.
                         .bg-white.tarjeta.h-100.shadow-app.bordes.overflow-hidden
                           img(src='@/assets/curso/temas/t2/tarjeta10_2.png', alt='').w-100
